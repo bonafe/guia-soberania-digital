@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E se o servidor sumisse? · Guia para soberania digital</title>
+<meta name="description" content="O que você já recebeu deveria continuar sendo seu, mesmo sem internet e mesmo se o serviço fechar. Um guia aberto para quem usa e para quem constrói aplicativos.">
+<meta name="theme-color" content="#0f5132">
+<meta property="og:title" content="E se o servidor sumisse amanhã?">
+<meta property="og:description" content="O que você já recebeu deveria continuar sendo seu. Guia aberto para soberania digital.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230f5132'/%3E%3Ccircle cx='50' cy='50' r='24' fill='%23f2b705'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+
+<header class="topo">
+  <a class="marca" href="#inicio" aria-label="Guia para soberania digital, início"><span class="marca-ponto" aria-hidden="true"></span>Soberania digital</a>
+  <nav aria-label="Principal">
+    <ul>
+      <li><a href="#demo">Veja</a></li>
+      <li><a href="#principios">Princípios</a></li>
+      <li><a href="#teste">Teste seu app</a></li>
+      <li><a href="#constroi">Quem constrói</a></li>
+      <li><a href="#ajude">Ajude</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="conteudo">
+
+<section class="heroi" id="inicio">
+  <p class="sobretitulo">Um guia aberto, em português</p>
+  <h1>E se o servidor <em>sumisse</em> amanhã?</h1>
+  <p class="lide">Ontem você recebeu uma análise, abriu um mapa, escreveu suas notas. Hoje a empresa fechou, ou você está sem sinal. <strong>O que ainda é seu?</strong></p>
+  <p class="lide">A resposta deveria ser: <strong>tudo o que você já recebeu</strong>. Este guia diz como construir aplicativos assim, e como cobrar isso de quem os faz.</p>
+  <p class="acoes">
+    <a class="botao" href="#demo">Veja a diferença em 10 segundos</a>
+    <a class="botao secundario" href="#constroi">Sou desenvolvedor</a>
+  </p>
+</section>
+
+<section id="demo" class="bloco" aria-labelledby="t-demo">
+  <h2 id="t-demo">Desligue o servidor</h2>
+  <p>Dois aplicativos de anotações. Um depende do servidor para tudo. O outro foi pensado para continuar com você. Aperte o botão e tente anotar.</p>
+
+  <div class="chave">
+    <button id="chave" type="button" role="switch" aria-checked="true" aria-describedby="chave-ajuda">
+      <span class="chave-trilho" aria-hidden="true"><span class="chave-bola"></span></span>
+      <span id="chave-rotulo">Servidor ligado</span>
+    </button>
+    <span id="chave-ajuda" class="ajuda">Simulação: nada sai do seu navegador.</span>
+  </div>
+
+  <div class="duelo">
+    <article class="celular" aria-labelledby="c1">
+      <h3 id="c1">App comum</h3>
+      <div class="tela" id="tela-comum" aria-live="polite"></div>
+      <button type="button" class="anotar" id="anotar-comum">Anotar</button>
+    </article>
+    <article class="celular bom" aria-labelledby="c2">
+      <h3 id="c2">App soberano</h3>
+      <div class="tela" id="tela-soberano" aria-live="polite"></div>
+      <button type="button" class="anotar" id="anotar-soberano">Anotar</button>
+    </article>
+  </div>
+  <p class="nota-demo" id="nota-demo" role="status"></p>
+</section>
+
+<section id="principios" class="bloco" aria-labelledby="t-princ">
+  <h2 id="t-princ">Quatro ideias simples</h2>
+  <ul class="cartoes">
+    <li>
+      <h3>Funciona sem internet</h3>
+      <p>Você fecha o aplicativo, desliga o Wi-Fi, abre de novo. Ele abre, mostra o que você tinha e deixa você trabalhar.</p>
+    </li>
+    <li>
+      <h3>O dado fica com você</h3>
+      <p>O que você recebeu e o que você escreveu fica no seu aparelho e sai dele só quando você mandar. Dá para exportar e levar para outro lugar.</p>
+    </li>
+    <li>
+      <h3>Peças que se trocam</h3>
+      <p>Se um serviço sair do ar, outro cumpre o mesmo papel. O aplicativo fala com contratos pequenos, e não com uma empresa.</p>
+    </li>
+    <li>
+      <h3>Ninguém perde o que fez</h3>
+      <p>Duas pessoas editam sem conexão. Quando voltam, as duas contribuições se juntam. Se for impossível juntar, o aplicativo mostra o conflito, e não apaga em silêncio.</p>
+    </li>
+  </ul>
+
+  <h3 class="sub">No dia a dia</h3>
+  <ul class="exemplos">
+    <li><strong>No sítio, sem sinal.</strong> Uma família anota plantios e tira fotos na agrofloresta. Na cidade, tudo se junta, sem trabalho perdido.</li>
+    <li><strong>Na academia.</strong> O treino de hoje fica registrado no seu aparelho. O que é seu não vira cadastro da academia.</li>
+    <li><strong>Na sala de aula sem internet.</strong> Um grupo colabora na rede local, sem depender de nada de fora.</li>
+  </ul>
+</section>
+
+<section id="teste" class="bloco" aria-labelledby="t-teste">
+  <h2 id="t-teste">O aplicativo que você usa é soberano?</h2>
+  <p>Marque o que é verdade. Não é uma nota oficial, é uma conversa com você mesmo.</p>
+  <form id="teste-form" class="teste">
+    <fieldset>
+      <legend class="visivel-leitor">Perguntas</legend>
+      <label><input type="checkbox"> Abre e funciona sem internet, depois de fechado e aberto de novo.</label>
+      <label><input type="checkbox"> Mostra o que já está no aparelho, sem tela de carregamento eterna.</label>
+      <label><input type="checkbox"> Tem como exportar tudo o que eu criei, em formato aberto e documentado.</label>
+      <label><input type="checkbox"> Eu consigo reimportar isso em outro lugar, sem o serviço original.</label>
+      <label><input type="checkbox"> Diz o que está pendente e o que já foi enviado.</label>
+      <label><input type="checkbox"> Se duas pessoas editarem sem conexão, nada some sem aviso.</label>
+    </fieldset>
+  </form>
+  <p class="resultado" id="resultado" role="status" aria-live="polite">Marque as perguntas acima.</p>
+</section>
+
+<section id="constroi" class="bloco escuro" aria-labelledby="t-constroi">
+  <h2 id="t-constroi">Para quem constrói</h2>
+  <p>O guia é uma especificação aberta, com <strong>testes de conformidade</strong>: outra equipe prova que cumpre o contrato com código próprio, sem ler o nosso. Quem não consegue entender uma mensagem sem abrir o código-fonte encontrou uma lacuna no guia.</p>
+  <ul class="links">
+    <li><a href="https://github.com/bonafe/guia-soberania-digital/blob/main/01-fundamentos.md"><strong>Fundamentos</strong><span>Autonomia do navegador, tipos de offline, pilha orquestrada, contratos, ingresso e confiança, conferência e proteção.</span></a></li>
+    <li><a href="https://github.com/bonafe/guia-soberania-digital/blob/main/02-sincronizacao.md"><strong>Sincronização e federação</strong><span>Identidade, revisões, conflitos, blobs e backup reconstruível. Em proposta.</span></a></li>
+    <li><a href="https://github.com/bonafe/guia-soberania-digital/blob/main/conformidade/README.md"><strong>Conformidade</strong><span>Ensaios A01–A13 e T01–T19, uma ficha por ensaio.</span></a></li>
+    <li><a href="https://github.com/bonafe/guia-soberania-digital/blob/main/referencias/README.md"><strong>Implementações de referência</strong><span>Inteligência Aberta e Ágora Digital, com o estado de cada capacidade.</span></a></li>
+    <li><a href="https://github.com/bonafe/guia-soberania-digital/blob/main/glossario.md"><strong>Glossário pt ↔ en</strong><span>Para implementar a partir de outro idioma.</span></a></li>
+  </ul>
+
+  <div class="honesto" role="note">
+    <h3>Sem exagero</h3>
+    <p>Versão 0.1, <strong>proposta</strong>. Os textos foram escritos a partir da documentação das referências. <strong>Nenhum ensaio de conformidade foi executado ainda.</strong> Cada capacidade é marcada como proposta, documentada, implementada ou demonstrada, e nada está marcado como demonstrado. Esse é o primeiro trabalho de quem quiser ajudar.</p>
+  </div>
+</section>
+
+<section id="ajude" class="bloco" aria-labelledby="t-ajude">
+  <h2 id="t-ajude">Como isso vira de todo mundo</h2>
+  <ol class="passos">
+    <li><strong>Pergunte.</strong> Antes de adotar um aplicativo: “e se vocês fecharem, o que eu levo comigo?”.</li>
+    <li><strong>Exija.</strong> Use as seis perguntas acima ao escolher ferramentas para a escola, a associação, a prefeitura, a empresa.</li>
+    <li><strong>Teste.</strong> Pegue um ensaio da conformidade, rode em um aplicativo e registre o resultado, inclusive quando falhar.</li>
+    <li><strong>Construa.</strong> Adote o guia em um projeto seu e conte o que ficou confuso.</li>
+  </ol>
+  <p class="acoes">
+    <button type="button" class="botao" id="copiar" data-texto="E se o servidor sumisse amanhã? O que você já recebeu deveria continuar sendo seu. Guia aberto para soberania digital:">Copiar texto para compartilhar</button>
+    <a class="botao secundario" href="https://github.com/bonafe/guia-soberania-digital">Ver no GitHub</a>
+  </p>
+  <p class="status-copia" id="status-copia" role="status" aria-live="polite"></p>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <p><strong>Guia para soberania digital.</strong> Versão 0.1, proposta. Em português, com glossário em inglês.</p>
+  <p>Este site não usa rastreadores, fontes nem arquivos externos. Licença do texto: a definir.</p>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>
